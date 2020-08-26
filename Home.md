@@ -2,7 +2,9 @@
 
 ## Disclaimer
 
-The Pandemic Card Tracker is application developed for personal use, as a predictive tool when playing the Pandemic and Pandemic Legacy family of board games. It is in no way affiliated with the authors or publishers of Pandemic. All trademarks are the property of their respective owners.
+The Pandemic Card Tracker is application developed for personal use, as a predictive tool when playing the Pandemic and Pandemic Legacy family of board games. The author is not responsible for any malfunction or other calamity which could result from the use of this application.
+
+It is in no way affiliated with the authors or publishers of Pandemic. All trademarks are the property of their respective owners.
 
 This help file is not a substitute for [the official Pandemic rules](https://www.zmangames.com/en/products/pandemic/). It only explains how to use the application to those who already know them.
 
