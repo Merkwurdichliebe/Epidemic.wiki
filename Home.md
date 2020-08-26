@@ -4,13 +4,15 @@
 
 The Draw Deck show the top 16 cards of the draw deck as a list of buttons. At the start of the game all these cards are hidden, so each button displays the total number of possible cards that can be drawn each time. A list of these possible cards is displayed left of the Draw Deck. Clicking a button in the Draw Deck will update the list to show the cards that can could be drawn from that position in the deck.
 
-## Draw Card
+If the identity of a card in a certain position of the Draw Deck is known — e.g. after an epidemic or a Quiet Night event (see below) — the button will display the card's name instead of the number of possible cards.
+
+## Drawing a card
 
 When drawing a card in the game, click the button under **Draw Card** corresponding to the city that has been revealed. It will be added to the deck selected under **Card destination**. When the app is launched, the Exile deck is selected by default to allow setting aside cards which aren't used during this session. Select **Discard** to allow cards to be moved from the Draw Deck to the Discard Deck. You can also select **Draw** to move them back if necessary or if you've made a mistake.
 
 ## Epidemic
 
-When an epidemic happens, select the card drawn from the bottom of the deck using the dropdown menu under **Epidemic**, then click **Shuffle as epidemic**. The selected card, along with the Discard Deck, is shuffled on top the of Draw Deck. The Draw Deck updates to show the new possible card draws.
+When an epidemic happens, select the card which was drawn from the bottom of the deck using the dropdown menu under **Epidemic**, then click **Shuffle as epidemic**. The selected card, along with the Discard Deck, is shuffled on top the of Draw Deck. The Draw Deck updates to show the new possible card draws.
 
 ## Quiet Night
 
