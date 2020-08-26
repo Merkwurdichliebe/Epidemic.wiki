@@ -2,7 +2,7 @@
 
 ## Disclaimer
 
-**Pandemic Card Tracker** is an application developed for personal use, as a predictive tool when playing the Pandemic and Pandemic Legacy family of board games. The author is not responsible for any malfunction or other calamity which could result from the use of this application.
+**Pandemic Card Tracker** is an application developed for personal use, as a predictive tool when playing the Pandemic and Pandemic Legacy family of board games, and as a way of learning GUI development with the [Tkinter library](https://docs.python.org/3/library/tkinter.html). The author is not responsible for any malfunction or other calamity which could result from the use of this application.
 
 **Pandemic Card Tracker** is in no way affiliated with the authors or publishers of **Pandemic**. All trademarks are the property of their respective owners.
 
