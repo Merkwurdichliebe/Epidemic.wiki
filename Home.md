@@ -1,5 +1,11 @@
 # Pandemic Card Tracker Help
 
+## Disclaimer
+
+The Pandemic Card Tracker is application developed for personal use, as a predictive tool when playing the Pandemic and Pandemic Legacy family of board games. It is in no way affiliated with the authors or publishers of Pandemic. All trademarks are the property of their respective owners.
+
+This help file is not a substitute for [the official Pandemic rules](https://www.zmangames.com/en/products/pandemic/). It only explains how to use the application to those who already know them.
+
 ## The Draw Deck
 
 The Draw Deck section shows the top 16 cards of the draw deck as a list of buttons. At the start of the game all these cards are hidden, so each button displays the total number of possible cards that can be drawn each time. A list of these possible cards is displayed left of the Draw Deck.
