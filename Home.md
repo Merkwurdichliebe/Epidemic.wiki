@@ -10,7 +10,7 @@ If the identity of a card in a certain position of the Draw Deck is known — e.
 
 ## Drawing a card
 
-When drawing a card in the game, click the button under **Draw Card** corresponding to the city that has been revealed. It will be added to the deck selected under **Card destination**.
+After drawing a card in the game, click the button under **Draw Card** corresponding to the city that has been revealed. It will be added to the deck selected under **Card destination**.
 
 When the app is launched, the Exile deck is selected by default to allow setting aside cards which aren't used during this session. Select **Discard** to allow cards to be moved from the Draw Deck to the Discard Deck. You can also select **Draw** to move them back if necessary or if you've made a mistake.
 
