@@ -15,3 +15,9 @@ When an epidemic happens, select the card drawn from the bottom of the deck usin
 ## Quiet Night
 
 The **Quiet Night** event allows you to reorder the top 8 cards of the Draw Deck. After you've drawn the cards in the game, simply click the corresponding cards in the Draw Card section to add them to your discard pile. Then, select **Draw** under **Card destination** and select the cards from the Discard Deck in the order you place them back on top of the Draw Deck.
+
+## Stats
+
+The **Stats** section shows the total number of cards in the deck (including exiled ones) and the number of cards in the discard pile.
+
+It also lists the cards which are the most frequent in the Draw Deck, as well as the probability for drawing one of them during the next draw operation.
