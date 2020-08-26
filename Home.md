@@ -40,4 +40,4 @@ It also lists the cards which are the most frequent in the Draw Deck, as well as
 
 ## Running the application on Windows
 
-The application was packaged as a macOS executable using [py2app](https://py2app.readthedocs.io/en/latest/). Although it hasn't been tested, the source code (available from the Code tab) should run a Windows machine from a Python 3 command line.
+The application was packaged as a macOS executable using [py2app](https://py2app.readthedocs.io/en/latest/). Although it hasn't been tested, the source code (available from the Code tab) should run on a Windows machine from a Python 3 command line.
