@@ -2,7 +2,9 @@
 
 ## The Draw Deck
 
-The Draw Deck section shows the top 16 cards of the draw deck as a list of buttons. At the start of the game all these cards are hidden, so each button displays the total number of possible cards that can be drawn each time. A list of these possible cards is displayed left of the Draw Deck. Clicking a button in the Draw Deck will update the list to show the cards that might be drawn from that position in the deck.
+The Draw Deck section shows the top 16 cards of the draw deck as a list of buttons. At the start of the game all these cards are hidden, so each button displays the total number of possible cards that can be drawn each time. A list of these possible cards is displayed left of the Draw Deck.
+
+Clicking a button in the Draw Deck will update the list to show the cards that might be drawn from that position in the deck. For example, clicking button that shows the number 4 will display the four cards which are the only possible draws at that position.
 
 If the identity of a card in a certain position of the Draw Deck is known — e.g. after an epidemic or a Quiet Night event (see below) — the button will display the card's name instead of the number of possible cards.
 
