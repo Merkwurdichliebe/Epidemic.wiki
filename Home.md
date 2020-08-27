@@ -6,7 +6,7 @@
 
 **Pandemic Card Tracker** is in no way affiliated with the authors or publishers of **Pandemic**. All trademarks are the property of their respective owners.
 
-This help file is not a substitute for [the official Pandemic rules](https://www.zmangames.com/en/products/pandemic/). It only explains how to use the application to those who already know them.
+This help file is not a substitute for [the official Pandemic rules](https://www.zmangames.com/en/products/pandemic/). It only explains how to use the application.
 
 # Installation
 
