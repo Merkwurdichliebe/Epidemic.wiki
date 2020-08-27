@@ -37,11 +37,3 @@ The **Quiet Night** event allows you to reorder the top 8 cards of the Draw Deck
 The **Stats** section shows the total number of cards in the deck (including exiled ones) and the number of cards in the discard pile.
 
 It also lists the cards which are the most frequent in the Draw Deck, as well as the probability for drawing one of them during the next draw operation.
-
-## Running the application on Windows
-
-The application was packaged as a macOS executable using [py2app](https://py2app.readthedocs.io/en/latest/). Although it hasn't been tested, the source code (available from the Code tab above) should run on a Windows machine from a Python 3 command line. The only files needed are the three .py files and the img folder:
-
-* Select Download ZIP and save the file to your hard drive.
-* Execute the following command in a Windows terminal:
-`python3 pandemic.py`
