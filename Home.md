@@ -23,6 +23,8 @@ The application was packaged as a macOS executable using [py2app](https://py2app
 * Execute the following command in a terminal window:
 `python3 pandemic.py`
 
+# Usage
+
 ## The Draw Deck
 
 The Draw Deck section shows the top 16 cards of the draw deck as a list of buttons. At the start of the game all these cards are hidden, so each button displays the total number of possible cards that can be drawn each time. A list of these possible cards is displayed left of the Draw Deck.
