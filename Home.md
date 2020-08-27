@@ -8,6 +8,14 @@
 
 This help file is not a substitute for [the official Pandemic rules](https://www.zmangames.com/en/products/pandemic/). It only explains how to use the application to those who already know them.
 
+## Running the application on Windows
+
+The application was packaged as a macOS executable using [py2app](https://py2app.readthedocs.io/en/latest/). Although it hasn't been tested, the source code (available from the Code tab above) should run on a Windows machine from a Python 3 command line. The only files needed are the three .py files and the img folder:
+
+* Select Download ZIP and save the file to your hard drive.
+* Execute the following command in a Windows terminal:
+`python3 pandemic.py`
+
 ## The Draw Deck
 
 The Draw Deck section shows the top 16 cards of the draw deck as a list of buttons. At the start of the game all these cards are hidden, so each button displays the total number of possible cards that can be drawn each time. A list of these possible cards is displayed left of the Draw Deck.
