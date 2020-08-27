@@ -8,12 +8,19 @@
 
 This help file is not a substitute for [the official Pandemic rules](https://www.zmangames.com/en/products/pandemic/). It only explains how to use the application to those who already know them.
 
-## Running the application on Windows
+# Installation
 
-The application was packaged as a macOS executable using [py2app](https://py2app.readthedocs.io/en/latest/). Although it hasn't been tested, the source code (available from the Code tab above) should run on a Windows machine from a Python 3 command line. The only files needed are the three .py files and the img folder:
+## macOS
 
-* Select Download ZIP and save the file to your hard drive.
-* Execute the following command in a Windows terminal:
+The zip file containing the application can be downloaded from the dist folder. The application doesn't require any installation and can be run from any folder. It doesn't create preferences or any other external file.
+
+## Windows or Linux
+
+The application was packaged as a macOS executable using [py2app](https://py2app.readthedocs.io/en/latest/). Although it hasn't been tested, the source code (available from the Code tab above) should run on a Windows or Linux machine from a Python 3 command line. The only files needed are the three .py files and the img folder:
+
+* Select Download ZIP and save the GitHub repository to your hard drive.
+* Delete the dist folder which contains the macOS application.
+* Execute the following command in a terminal window:
 `python3 pandemic.py`
 
 ## The Draw Deck
