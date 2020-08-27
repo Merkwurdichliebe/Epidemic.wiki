@@ -16,7 +16,7 @@ The zip file containing the application can be downloaded from the dist folder. 
 
 ## Windows or Linux
 
-The application was packaged as a macOS executable using [py2app](https://py2app.readthedocs.io/en/latest/). Although it hasn't been tested, the source code (available from the Code tab above) should run on a Windows or Linux machine from a Python 3 command line. The only files needed are the three .py files and the img folder:
+The application was packaged as a macOS executable using [py2app](https://py2app.readthedocs.io/en/latest/). Although it hasn't been tested, the source code (available from the Code tab above) should run on a Windows or Linux machine from a Python 3 command line. The only files needed are the three .py files and the img folder.
 
 * Select Download ZIP and save the GitHub repository to your hard drive.
 * Delete the dist folder which contains the macOS application.
