@@ -1,10 +1,10 @@
-# Pandemic Card Tracker Help
+# Pandemic Deck Tracker Help
 
 ## Disclaimer
 
-**Pandemic Card Tracker** is an application developed for personal use, as a predictive tool when playing the Pandemic and Pandemic Legacy family of board games, and as a way of learning Python GUI development with the [Tkinter library](https://docs.python.org/3/library/tkinter.html). The author is not responsible for any malfunction or other calamity which could result from the use of this application.
+**Pandemic Deck Tracker** is an application developed for personal use, as a predictive tool when playing the Pandemic and Pandemic Legacy family of board games, and as a way of learning Python GUI development with the [Tkinter library](https://docs.python.org/3/library/tkinter.html). The author is not responsible for any malfunction or other calamity which could result from the use of this application.
 
-**Pandemic Card Tracker** is in no way affiliated with the authors or publishers of **Pandemic**. All trademarks are the property of their respective owners.
+**Pandemic Deck Tracker** is in no way affiliated with the authors or publishers of **Pandemic**. All trademarks are the property of their respective owners.
 
 This help file is not a substitute for [the official Pandemic rules](https://www.zmangames.com/en/products/pandemic/). It only explains how to use the application.
 
