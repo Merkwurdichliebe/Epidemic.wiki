@@ -44,7 +44,7 @@ If the identity of a specific card in a specific position of the Draw Deck is kn
 
 ## Drawing a card
 
-The **Draw Card** section shows the cards that can be drawn from the top of the draw deck. After drawing a card in the game, click the button under **Draw Card** corresponding to the city that has been revealed. It will be added to the deck selected under **Card destination**.
+The **Draw Card** section shows the cards that can be drawn from the top of the draw deck. After drawing a card in the game, click the button under **Draw Card** corresponding to the city that has been revealed. It will be added to the deck selected under **Card destination** (most of the time this will be the discard pile).
 
 When the app is launched, the Excluded deck is selected by default to allow setting aside cards which aren't used during this session. Select **Discard** to allow cards to be moved from the Draw Deck to the Discard Deck. You can also select **Draw (Top)** to move a card back to the top draw deck pool if necessary or if you've made a mistake.
 
