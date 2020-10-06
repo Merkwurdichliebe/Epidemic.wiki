@@ -47,9 +47,25 @@ When the app is launched, the Excluded deck is selected by default to allow sett
 
 When an epidemic happens, select the card that was drawn from the bottom of the deck using the dropdown menu under **Epidemic**, then click **Shuffle as epidemic**. The selected card, along with the Discard Deck, is shuffled on top the of Draw Deck, creating a new card pool. The Pool Selector updates to show the new possible card draws.
 
+## Drawing cards into the Draw Deck
+
+Cards can be drawn back into the Draw Deck in one of three modes, available as separate destinations:
+
+#### Draw (Top)
+
+Shuffles the card into the topmost pool of cards. Use this if you've drawn a card by mistake and wish to place it back into the Draw Deck for use later.
+
+### Draw (Bottom)
+
+Shuffles the card into the bottom pool of cards. Use this is you need to trigger an epidemic using a card in the Excluded deck.
+
+### Draw (Single)
+
+Adds the card as a singleton to the top of the Draw Deck. Use this for the **Quiet Night** event.
+
 ## Quiet Night
 
-The **Quiet Night** event allows you to reorder the top 8 cards of the Draw Deck. After you've drawn the cards in the game, simply click the corresponding cards in the Draw Card section to add them to your discard pile. Then, select **Draw** under **Card destination** and select the cards from the Discard Deck in the order you place them back on top of the Draw Deck.
+The **Quiet Night** event allows you to reorder the top 8 cards of the Draw Deck. After you've drawn the cards in the game, simply click the corresponding cards in the Draw Card section to add them to your discard pile. Then, select **Draw (Single)** under **Card destination** and select the cards from the Discard Deck in the order you place them back on top of the Draw Deck.
 
 ## Stats
 
