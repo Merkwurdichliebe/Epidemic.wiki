@@ -12,16 +12,11 @@ This help file is not a substitute for [the official Pandemic rules](https://www
 
 ## macOS
 
-The zip file containing the application can be downloaded from the dist folder. The application doesn't require any installation and can be run from any folder. It doesn't create preferences or any other external file.
+The application was packaged as a macOS executable using [pyinstaller](https://pyinstaller.readthedocs.io/en/stable/). The zip file containing the application can be downloaded from the dist folder. The application doesn't require any installation and can be run from any folder. It doesn't create preferences or any other external file. It requires macOS 10.13 High Sierra but has only been tested on macOS 10.15 Catalina. 
 
-## Windows or Linux
+## Windows
 
-The application was packaged as a macOS executable using [py2app](https://py2app.readthedocs.io/en/latest/). Although it hasn't been tested, the source code (available from the Code tab above) should run on a Windows or Linux machine from a Python 3 command line. The only files needed are the three .py files and the img folder.
-
-* Select Download ZIP and save the GitHub repository to your hard drive.
-* Delete the dist folder which contains the macOS application.
-* Execute the following command in a terminal window:
-`python3 pandemic.py`
+For Windows, the application is less elegantly packaged but runs just fine (tested on Windows 10). Download and unzip the file into any folder, then double-click on `epidemic.exe`.
 
 # Usage
 
