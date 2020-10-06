@@ -78,4 +78,4 @@ The **Quiet Night** event allows you to reorder the top 8 cards of the Draw Deck
 
 The **Stats** section shows the total number of cards in the deck (including excluded ones) and the number of cards in the discard pile.
 
-It also lists the cards which are the most frequent in the Draw Deck, as well as the probability for drawing one of them during the next draw operation.
+It also lists the cards which are the most frequent in the Draw Deck, as well as the probability for drawing one of them during the next draw. For example, if the top 4 cards are Atlanta, Cairo and two copies of Los Angeles (in an unknown order), the stats will show Los Angeles with a top probability of 50%.
