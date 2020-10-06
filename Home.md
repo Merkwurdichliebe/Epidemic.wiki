@@ -48,7 +48,7 @@ The **Draw Card** section shows the cards that can be drawn from the top of the 
 
 Some games will ask you to set aside a card. Such a card should not be deleted from the `cards.yml` configuration file. This is what the **Excluded** deck is for. When the app is launched, the **Excluded deck** is selected by default to allow setting aside cards.
 
-When you are finished and are ready to start the game, select **Discard** to allow cards to be moved from the Draw Deck to the Discard Deck.
+When you are finished and are ready to start the game, select **Discard** as the destination to allow cards to be moved from the Draw Deck to the Discard Deck.
 
 ## Epidemic
 
