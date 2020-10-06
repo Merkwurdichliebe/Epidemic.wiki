@@ -2,7 +2,9 @@
 
 ## Disclaimer
 
-**Epidemic** is an application developed for personal use, as a predictive tool when playing the Pandemic and Pandemic Legacy family of board games, and as a way of learning Python GUI development with the [Qt GUI library](https://www.qt.io/qt-for-python). The author is not responsible for any malfunction or other calamity which could result from the use of this application.
+**Epidemic** is an application developed for personal use, as a predictive tool when playing the Pandemic and Pandemic Legacy family of board games, and as a way of learning Python GUI development with the [Qt GUI library](https://www.qt.io/qt-for-python).
+
+The author is not responsible for any malfunction or other calamity which could result from the use of this application.
 
 **Epidemic** is in no way affiliated with the authors or publishers of **Pandemic**. All trademarks are the property of their respective owners.
 
