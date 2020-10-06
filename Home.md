@@ -55,11 +55,11 @@ Cards can be drawn back into the Draw Deck in one of three modes, available as s
 
 Shuffles the card into the topmost pool of cards. Use this if you've drawn a card by mistake and wish to place it back into the Draw Deck for use later.
 
-### Draw (Bottom)
+#### Draw (Bottom)
 
 Shuffles the card into the bottom pool of cards. Use this is you need to trigger an epidemic using a card in the Excluded deck.
 
-### Draw (Single)
+#### Draw (Single)
 
 Adds the card as a singleton to the top of the Draw Deck. Use this for the **Quiet Night** event.
 
