@@ -52,7 +52,7 @@ When you are finished and are ready to start the game, select **Discard** as the
 
 ## Epidemic
 
-When an epidemic happens, select the card that was drawn from the bottom of the deck using the dropdown menu under **Epidemic**, then click **Shuffle as epidemic**. The selected card, along with the Discard Deck, is shuffled on top the of Draw Deck, creating a new card pool. The Pool Selector updates to show the new possible card draws.
+When you draw an epidemic from the player deck, reveal a card from the bottom of the draw deck as per the game rules. Then use the dropdown menu under **Epidemic** to select that card and click **Shuffle as epidemic**. The selected card, along with the Discard Deck, is shuffled on top the of Draw Deck, creating a new card pool. The Pool Selector updates to show the new possible card draws.
 
 ## Drawing cards into the Draw Deck
 
