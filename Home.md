@@ -25,25 +25,27 @@ The application was packaged as a macOS executable using [py2app](https://py2app
 
 # Usage
 
-## The Draw Deck
+## Selecting a game
 
-The Draw Deck section shows the top 16 cards of the draw deck as a list of buttons. At the start of the game all these cards are hidden, so each button displays the total number of possible cards that can be drawn each time. A list of these possible cards is displayed left of the Draw Deck.
+On launch, a dialog box allows selecting the game to be played. The games and associated cards are defined in the cards.yml file.
 
-Clicking a button in the Draw Deck will update the list to show the cards that might be drawn from that position in the deck. For example, clicking button that shows the number 4 will display the four cards which are the only possible draws at that position.
+## The Pool Selector
 
-If the identity of a card in a certain position of the Draw Deck is known — e.g. after an epidemic or a Quiet Night event (see below) — the button will display the card's name instead of the number of possible cards.
+The Pool Selector represents the top 16 cards of the draw deck as a column of buttons. At the start of the game all these cards are face down, so each button displays the total number of possible cards that can be found at each position. At the start of the game, with no cards revealed yet, these totals are all identical.
+
+Clicking a button in the Pool Selector will update the list on the left to show the cards that might exist at that position in the deck. For example, clicking button that shows the number 4 will display the four cards which are the only possible draws at that position.
+
+If the identity of a specific card in a specific position of the Draw Deck is known — e.g. after an epidemic or a Quiet Night event (see below) — the button will display the card's name instead of the number of possible cards.
 
 ## Drawing a card
 
-After drawing a card in the game, click the button under **Draw Card** corresponding to the city that has been revealed. It will be added to the deck selected under **Card destination**.
+The **Draw Card** section shows the cards that can be drawn from the top of the draw deck. After drawing a card in the game, click the button under **Draw Card** corresponding to the city that has been revealed. It will be added to the deck selected under **Card destination**.
 
-When the app is launched, the Exile deck is selected by default to allow setting aside cards which aren't used during this session. Select **Discard** to allow cards to be moved from the Draw Deck to the Discard Deck. You can also select **Draw** to move them back if necessary or if you've made a mistake.
-
-The buttons for drawing cards reflect the current state of the Draw Deck. If the card at the top of the Draw Deck is known, it will be the only possible draw choice.
+When the app is launched, the Excluded deck is selected by default to allow setting aside cards which aren't used during this session. Select **Discard** to allow cards to be moved from the Draw Deck to the Discard Deck. You can also select **Draw (Top)** to move a card back to the top draw deck pool if necessary or if you've made a mistake.
 
 ## Epidemic
 
-When an epidemic happens, select the card which was drawn from the bottom of the deck using the dropdown menu under **Epidemic**, then click **Shuffle as epidemic**. The selected card, along with the Discard Deck, is shuffled on top the of Draw Deck. The Draw Deck updates to show the new possible card draws.
+When an epidemic happens, select the card that was drawn from the bottom of the deck using the dropdown menu under **Epidemic**, then click **Shuffle as epidemic**. The selected card, along with the Discard Deck, is shuffled on top the of Draw Deck, creating a new card pool. The Pool Selector updates to show the new possible card draws.
 
 ## Quiet Night
 
@@ -51,6 +53,6 @@ The **Quiet Night** event allows you to reorder the top 8 cards of the Draw Deck
 
 ## Stats
 
-The **Stats** section shows the total number of cards in the deck (including exiled ones) and the number of cards in the discard pile.
+The **Stats** section shows the total number of cards in the deck (including excluded ones) and the number of cards in the discard pile.
 
 It also lists the cards which are the most frequent in the Draw Deck, as well as the probability for drawing one of them during the next draw operation.
