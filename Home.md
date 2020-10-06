@@ -24,7 +24,15 @@ For Windows, the application is less elegantly packaged but runs just fine (test
 
 ## Selecting a game
 
-On launch, a dialog box allows selecting the game to be played. The games and associated cards are defined in the cards.yml file.
+On launch, a dialog box allows selecting the game to be played. The games and associated cards are defined in a `cards.yml` file which can be modified in any text editor. Since the application doesn't install preference files, this file needs to be edited directly through the file system.
+
+#### On macOS
+
+Right-click the application and choose Show Package Contents. Navigate to the `Contents/Resources/data` folder and edit the `cards.yml` file. Restart the application for the changes to take effect.
+
+#### On Windows
+
+Inside the application's folder, find the `data` folder and edit the `cards.yml` file. Restart the application for the changes to take effect.
 
 ## The Pool Selector
 
