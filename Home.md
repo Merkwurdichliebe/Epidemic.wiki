@@ -72,7 +72,7 @@ Adds the card as a singleton to the top of the Draw Deck. Use this for the **Qui
 
 ## Quiet Night
 
-The **Quiet Night** event allows you to reorder the top 8 cards of the Draw Deck. After you've drawn the cards in the game, simply click the corresponding cards in the Draw Card section to add them to your discard pile. Then, select **Draw (Single)** under **Card destination** and select the cards from the Discard Deck in the order you place them back on top of the Draw Deck.
+The **Quiet Night** event allows you to reorder the top 8 cards of the Draw Deck. After you've drawn those 8 cards in the game, click the corresponding cards in the Draw Card section to add them to your discard pile. Then, select **Draw (Single)** under **Card destination** and select the cards from the Discard Deck in the order you with to place them back on top of the Draw Deck (bottom-most card first).
 
 ## Stats
 
