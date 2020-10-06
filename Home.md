@@ -56,7 +56,7 @@ When you draw an epidemic from the player deck, reveal a card from the bottom of
 
 ## Putting cards back into the Draw Deck
 
-Cards can be drawn back into the Draw Deck in one of three modes, available as separate destinations:
+Cards can be put back into the Draw Deck in one of three modes, available as separate destinations:
 
 #### Draw (Top)
 
