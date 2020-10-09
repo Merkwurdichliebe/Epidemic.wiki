@@ -74,7 +74,7 @@ It also lists the cards which are the most frequent in the Draw Deck, as well as
 
 ## Adding cards to Legacy games
 
-When playing **Pandemic Legacy** games, more cards are discovered and, sometimes, destroyed. Since a game's progress is unpredictable, these changes to the Draw Deck need to be updated manually by editing the `cards.yml` file. It can be edited using any plain-text editor and its contents should be self-explanatory.
+When playing **Pandemic Legacy** games, more cards are discovered and, sometimes, destroyed. Since a game's progress is unpredictable, these changes to the Draw Deck need to be updated manually by editing the `cards.yml` file. It can be edited using any plain-text editor and its contents should be self-explanatory. You can safely delete games or language versions that you do not need.
 
 #### On macOS
 
