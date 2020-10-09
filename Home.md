@@ -14,7 +14,7 @@ This help file is not a substitute for [the official Pandemic rules](https://www
 
 ## macOS
 
-The application was packaged as a macOS executable using [pyinstaller](https://pyinstaller.readthedocs.io/en/stable/). The zip file containing the application can be downloaded from the dist folder. The application doesn't require any installation and can be run from any folder. It doesn't create preferences or any other external file. It requires macOS 10.13 High Sierra but has only been tested on macOS 10.15 Catalina. 
+The application was packaged as a macOS executable using [pyinstaller](https://pyinstaller.readthedocs.io/en/stable/). The zip file containing the application can be downloaded from the dist folder. The application doesn't use an installer and can be run from any folder. It doesn't create preferences or any other external file. It requires macOS 10.13 High Sierra but has only been tested on macOS 10.15 Catalina. 
 
 ## Windows
 
@@ -24,15 +24,7 @@ For Windows, the application is less elegantly packaged but runs just fine (test
 
 ## Selecting a game
 
-On launch, a dialog box allows selecting the game to be played. The games and associated cards are defined in a `cards.yml` file which can be modified in any text editor. Since the application doesn't install preference files, this file needs to be edited directly through the file system.
-
-#### On macOS
-
-Right-click the application and choose Show Package Contents. Navigate to the `Contents/Resources/data` folder and edit the `cards.yml` file. Restart the application for the changes to take effect.
-
-#### On Windows
-
-Inside the application's folder, find the `data` folder and edit the `cards.yml` file. Restart the application for the changes to take effect.
+On launch, a dialog box allows selecting the game to be played. The games and associated cards are defined in a `cards.yml` file (see below).
 
 ## The Pool Selector
 
@@ -79,3 +71,15 @@ The **Quiet Night** event allows you to reorder the top 8 cards of the Draw Deck
 The **Stats** section shows the total number of cards in the deck (including excluded ones) and the number of cards in the discard pile.
 
 It also lists the cards which are the most frequent in the Draw Deck, as well as the probability for drawing one of them during the next draw. For example, if the top 4 cards are Atlanta, Cairo and two copies of Los Angeles (in an unknown order), the stats will show Los Angeles with a top probability of 50%.
+
+## Adding cards to Legacy games
+
+When playing **Pandemic Legacy** games, more cards are discovered and, sometimes, destroyed. Since a game's progress is unpredictable, these changes to the Draw Deck need to be updated manually by editing the `cards.yml` file. It can be edited using any plain-text editor and its contents should be self-explanatory.
+
+#### On macOS
+
+Right-click the application and choose Show Package Contents. Navigate to the `Contents/Resources/data` folder and open the `cards.yml` file. Save the file and restart the application for changes to take effect.
+
+#### On Windows
+
+Inside the application's folder, find the `data` folder and edit the `cards.yml` file. Restart the application for any changes to take effect.
