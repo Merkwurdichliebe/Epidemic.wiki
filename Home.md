@@ -32,7 +32,7 @@ The Pool Selector represents the top 16 cards of the draw deck as a column of bu
 
 Clicking a button in the Pool Selector will update the list on the left to show the cards that might exist at that position in the deck. For example, clicking button that shows the number 4 will display the four cards which are the only possible draws at that position.
 
-If the identity of a specific card in a specific position of the Draw Deck is known — e.g. after an epidemic or a Quiet Night event (see below) — the button will display the card's name instead of the number of possible cards.
+If the identity of a specific card in a specific position of the Draw Deck is known — e.g. after an epidemic or a Forecast event (see below) — the button will display the card's name instead of the number of possible cards.
 
 ## Drawing a card
 
@@ -60,11 +60,11 @@ Shuffles the card into the bottom pool of cards. Use this is you need to trigger
 
 #### Draw (Single)
 
-Adds the card as a singleton to the top of the Draw Deck. Use this for the **Quiet Night** event.
+Adds the card as a singleton to the top of the Draw Deck. Use this for the **Forecast** event.
 
-## Quiet Night
+## Forecast
 
-The **Quiet Night** event allows you to reorder the top 8 cards of the Draw Deck. After you've drawn those 8 cards in the game, click the corresponding cards in the Draw Card section to add them to your discard pile. Then, select **Draw (Single)** under **Card destination** and select the cards from the Discard Deck in the order you with to place them back on top of the Draw Deck (bottom-most card first).
+The **Forecast** event allows you to reorder the top 8 cards of the Draw Deck. After you've drawn those 8 cards in the game, click the corresponding cards in the Draw Card section to add them to your discard pile. Then, select **Draw (Single)** under **Card destination** and select the cards from the Discard Deck in the order you with to place them back on top of the Draw Deck (bottom-most card first).
 
 ## Stats
 
