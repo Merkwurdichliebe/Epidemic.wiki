@@ -26,9 +26,9 @@ For Windows, the application is less elegantly packaged but runs just fine (test
 
 On launch, a dialog box allows selecting the game to be played. The games and associated cards are defined in a `cards.yml` file (see below).
 
-## The Pool Selector
+## The Infection Deck
 
-The Pool Selector represents the top 16 cards of the **Infection Deck** as a column of buttons. At the start of the game all these cards are face down, so each button displays the total number of possible cards that can be found at each position. At the start of the game, with no cards revealed yet, these totals are all identical.
+The Infection Deck represents the top 16 cards of the in-game Infection Deck as a column of buttons. At the start of the game all these cards are face down, so each button displays the total number of possible cards that can be found at each position. At the start of the game, with no cards revealed yet, these totals are all identical.
 
 Clicking a button in the Pool Selector will update the list on the left to show the cards that might exist at that position in the deck. For example, clicking button that shows the number 4 will display the four cards which are the only possible draws at that position.
 
