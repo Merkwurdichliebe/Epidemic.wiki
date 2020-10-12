@@ -64,7 +64,7 @@ Adds the card as a singleton to the top of the Draw Deck. Use this for the **For
 
 ## Forecast
 
-The **Forecast** event allows you to reorder the top 8 cards of the Infection Deck. After you've drawn those 8 cards in the game, click the corresponding cards in the Draw Card section to add them to your discard pile. Then, select ** Infection (Single)** under **Card destination** and select the cards from the Discard Deck in the order you with to place them back on top of the Infection Deck (bottom-most card first).
+The **Forecast** event allows you to reorder the top 8 cards of the Infection Deck. After you've drawn those 8 cards in the game, click the corresponding cards in the Draw Card section to add them to your discard pile. Then, select **Infection (Single)** under **Card destination** and select the cards from the Discard Deck in the order you with to place them back on top of the Infection Deck (bottom-most card first).
 
 ## Stats
 
