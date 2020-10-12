@@ -14,11 +14,11 @@ This help file is not a substitute for [the official Pandemic rules](https://www
 
 ## macOS
 
-The application was packaged as a macOS executable using [pyinstaller](https://pyinstaller.readthedocs.io/en/stable/). The zip file containing the application can be downloaded from the dist folder. The application doesn't use an installer and can be run from any folder. It doesn't create preferences or any other external file. It requires macOS 10.13 High Sierra but has only been tested on macOS 10.15 Catalina. A trip to the Security & Privacy panel in System Preferences might be needed in order to explicitly allow the application to run.
+The application was packaged as a macOS executable using [pyinstaller](https://pyinstaller.readthedocs.io/en/stable/). The zip file containing the application can be downloaded from the `builds` folder. The application doesn't use an installer and can be run from any folder. It doesn't create preferences or any other external file. It requires macOS 10.13 High Sierra but has only been tested on macOS 10.15 Catalina. A trip to the Security & Privacy panel in System Preferences might be needed in order to explicitly allow the application to run.
 
 ## Windows
 
-For Windows, the application is less elegantly packaged but runs just fine (tested on Windows 10). Download and unzip the file into any folder, then double-click on `epidemic.exe`.
+For Windows, the application is less elegantly packaged but runs just fine (tested on Windows 10). Download it from the `builds` folder. Unzip the file into any folder on your hard drive, then double-click on `epidemic.exe`.
 
 # Usage
 
