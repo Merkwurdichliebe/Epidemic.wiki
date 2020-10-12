@@ -30,7 +30,7 @@ On launch, a dialog box allows selecting the game to be played. The games and as
 
 The Infection Deck represents the top 16 cards of the in-game Infection Deck as a column of buttons. At the start of the game all these cards are face down, so each button displays the total number of possible cards that can be found at each position. At the start of the game, with no cards revealed yet, these totals are all identical.
 
-Clicking a button in the Pool Selector will update the list on the left to show the cards that might exist at that position in the deck. For example, clicking button that shows the number 4 will display the four cards which are the only possible draws at that position.
+Clicking a button in the Infection Deck will update the list on the left to show the cards that might exist at that position in the deck. For example, clicking button that shows the number 4 will display the four cards which are the only possible draws at that position.
 
 If the identity of a specific card in a specific position of the Draw Deck is known — e.g. after an epidemic or a Forecast event (see below) — the button will display the card's name instead of the number of possible cards.
 
