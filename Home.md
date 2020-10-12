@@ -44,7 +44,7 @@ When you are finished and are ready to start the game, select **Discard** as the
 
 ## Epidemic
 
-When you draw an epidemic from the player deck, reveal a card from the bottom of the Infection Deck as per the game rules. Then use the dropdown menu under **Epidemic** to select that card and click **Shuffle as epidemic**. The selected card, along with the Discard Deck, is shuffled on top the of the Infection Deck, creating a new card pool. The Pool Selector updates to show the new possible card draws.
+When you draw an epidemic from the player deck, reveal a card from the bottom of the Infection Deck as per the game rules. Then use the dropdown menu under **Epidemic** to select that card and click **Shuffle as epidemic**. The selected card, along with the Discard Deck, is shuffled on top the of the Infection Deck, creating a new card pool. The Infection Deck updates to show the new possible card draws.
 
 ## Putting cards back into the Infection Deck
 
