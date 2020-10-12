@@ -20,6 +20,10 @@ The application was packaged as a macOS executable using [pyinstaller](https://p
 
 For Windows, the application is less elegantly packaged but runs just fine (tested on Windows 10). Download it from the `builds` folder. Unzip the file into any folder on your hard drive, then double-click on `epidemic.exe`.
 
+## Run using Python
+
+You can download the source directly and run the `epidemic.py` Python script. The script requires Python 3.7.6, as later versions or Python are not compatible with current version of Qt. The only modules that are required by the script are `PySide2` and `pyaml`. For macOS, `pyobjc` is needed as well. 
+
 # Usage
 
 ## Selecting a game
